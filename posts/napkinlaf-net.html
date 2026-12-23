@@ -1,0 +1,221 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Creating a .NET version of the napkinlaf from java">
+    <meta name="author" content="alexhedley">
+
+  <title>Alex Hedley - Napkin Look &amp; Feel .NET</title>
+
+  <link rel="canonical" href='https://alexhedley.github.io/blog/posts/napkinlaf-net'>
+
+      <link type="application/rss+xml" rel="alternate" title="Alex Hedley" href="/blog/feed.rss" />
+      <link type="application/atom+xml" rel="alternate" title="Alex Hedley" href="/blog/feed.atom" />
+
+  <meta name="application-name" content='Alex Hedley' />
+  <meta name="msapplication-tooltip" content='Alex Hedley' />
+  <meta name="msapplication-starturl" content='/blog/' />
+
+  <meta property="og:title" content='Alex Hedley - Napkin Look &amp; Feel .NET' />
+    <meta property="og:image" content='/blog/images/banner.png' />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content='https://alexhedley.github.io/blog/posts/napkinlaf-net' />
+
+  <link rel="icon" href='/blog/favicon.ico'>
+
+  <!-- Custom fonts for this template -->
+  <link href='/blog/vendor/fontawesome-free/css/all.min.css' rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" data-no-mirror>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" data-no-mirror>
+
+  <!-- Styles for this template (also includes Bootstrap) -->
+  <link href='/blog/scss/clean-blog.css' rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-core.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/plugins/autoloader/prism-autoloader.min.js" data-no-mirror></script>
+  <script src="https://cdn.jsdelivr.net/npm/quicklink@2.3.0/dist/quicklink.umd.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.css" rel="stylesheet">
+
+  <link href="/blog/scss/TabGroup.css" rel="stylesheet" type="text/css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" href="../assets/css/override.css">
+
+  
+
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href='/blog/'>Alex Hedley</a>
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+      Menu
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+    <a class="nav-link" href="/blog/posts">Posts</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/blog/tags">Tags</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/blog/stats">Stats</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/blog/about">About</a>
+  </li>
+
+          <li class="nav-item">
+            <span class="nav-link">
+              <form class="form-inline my-2 my-lg-0" action="/blog/search" method="GET">
+                <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search" name="query">
+                <input type="submit" hidden />
+              </form>
+            </span>
+          </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Page Header -->
+  
+<header class="masthead" style="background-image: url(&quot;/blog/images/banner.png&quot;)">
+  <div class="container position-relative">
+    <div class="row">
+      <div class="col-md-12">
+        <div class='post-heading'>
+          <h1>
+            Napkin Look &amp; Feel .NET
+          </h1>
+            <span class="subheading">Creating a .NET version of the napkinlaf from java</span>
+            <div class="meta">Published on Wednesday, 23 December 2026</div>
+              <div class="mt-3">
+                  <a href="/blog/tags/programming" class="badge text-bg-light"> programming</a>
+                  <a href="/blog/tags/dotnet" class="badge text-bg-light"> dotnet</a>
+                  <a href="/blog/tags/blazor" class="badge text-bg-light"> blazor</a>
+                  <a href="/blog/tags/csharp" class="badge text-bg-light"> csharp</a>
+                  <a href="/blog/tags/copilot" class="badge text-bg-light"> copilot</a>
+                <span>~2 minutes</span>
+              </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Main Content -->
+  <div class="container">
+    <div class="row">
+      <div id="content" class="col-md-12">
+        <!-- # Napkin Look & Feel .NET -->
+<p>Back in uni I was building java apps and used <a href="https://napkinlaf.sourceforge.net/">napkinlaf</a> as the theme.</p>
+<p>Their overview states <em>The Napkin Look &amp; Feel is a pluggable Java look and feel that looks like it was scrawled on a napkin. You can use it to make provisional work actually look provisional, or just for fun.</em> which is why it's great when you're building a prototype. If you show someone a semi-working app, filled with sample data, smoke and mirrors and it's not production ready you know you're going to here will it be ready next week and you have to give the horrible news...</p>
+<p><img src="images/dotNET/napkinlaf/enabled-image-buttons.jpeg" alt="Enabled Image Buttons" title="Enabled Image Buttons" /></p>
+<p>Adding another <a href="https://alexhedley.com/projects/">project</a> to my unfinished pile I got to work, with the help of <a href="github-copilot">GitHub Copilot</a>, to build a web version of the theme to use in a Blazor app, and built a number of the components. There's a Blazor Server and WASM app showcasing the different controls you can use in your app. I also created a <a href="/blazingstory">Blazing Story</a> project to showcase them all, be sure to check that out.</p>
+<p>Visit the <a href="https://alexhedley.com/napkinlaf-net/">website</a> and the <a href="https://alexhedley.com/napkinlaf-net/docs/">docs</a> on how to use it. I've published it on <a href="https://github.com/AlexHedley/napkinlaf-net/pkgs/nuget/NapkinLaf.Components">GitHub Packages</a> with it's own <a href="https://github.com/AlexHedley/napkinlaf-net/releases">Release</a> and <a href="https://www.nuget.org/packages/NapkinLaf.Components/">nuget</a>.</p>
+<p>Should <em>I</em> build a WinForms/WPF/WinUI/UWP/MAUI/Uno or Avalonia theme too?</p>
+<p>Are there any controls missing you'd want to use in your prototypes?</p>
+<p><img src="images/dotNET/napkinlaf/social-preview.png" alt="Social Preview" title="Social Preview" /></p>
+<h2 id="website">🌍 Website</h2>
+<ul>
+<li><a href="https://alexhedley.com/napkinlaf-net/">https://alexhedley.com/napkinlaf-net/</a></li>
+<li><a href="https://alexhedley.com/napkinlaf-net/docs/">https://alexhedley.com/napkinlaf-net/docs/</a></li>
+</ul>
+<h2 id="source">Source</h2>
+<p><a href="https://www.nuget.org/packages/NapkinLaf.Components/"><img src="https://img.shields.io/nuget/v/NapkinLaf.Components.svg?logo=nuget" alt="NuGet Version" /></a>
+<a href="https://www.nuget.org/packages/NapkinLaf.Components/"><img src="https://img.shields.io/nuget/dt/NapkinLaf.Components?logo=nuget/" alt="NuGet Downloads" /></a></p>
+<ul>
+<li><a href="https://github.com/AlexHedley/napkinlaf-net">https://github.com/AlexHedley/napkinlaf-net</a></li>
+<li>nuget package <a href="https://www.nuget.org/packages/NapkinLaf.Components/">https://www.nuget.org/packages/NapkinLaf.Components/</a></li>
+</ul>
+<h2 id="links">🔗 Links</h2>
+<ul>
+<li>Original source: <a href="https://napkinlaf.sourceforge.net/">https://napkinlaf.sourceforge.net/</a></li>
+</ul>
+
+
+        
+
+      </div>
+    </div>
+  <div id="comments-container" class="row">
+    <script src="https://giscus.app/client.js"
+        data-repo='alexhedley/blog'
+        data-repo-id='R_kgDOJjXJmQ'
+        data-category-id='DIC_kwDOJjXJmc4CXRaX'
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+
+  </div>
+  </div>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <p class="copyright">Copyright &#xA9; 2026</p>
+
+        <ul class="list-inline text-center small">
+            <li class="list-inline-item">
+              <a href="/blog/feed.rss"><i class="fa fa-rss"></i> RSS Feed</a>
+            </li>
+            <li class="list-inline-item">
+              <a href="/blog/feed.atom"><i class="fa fa-rss"></i> Atom Feed</a>
+            </li>
+        </ul>
+        <br />
+        <div class="font-weight-bold small"><a href="https://statiq.dev">Generated by Statiq</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Scripts -->
+  <script src='/blog/vendor/bootstrap/js/bootstrap.bundle.min.js'></script>
+  <script src='/blog/vendor/startbootstrap-clean-blog/js/scripts.js'></script>
+  <script src='/blog/js/clean-blog.js'></script>
+      <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQV2ZWNX32"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CQV2ZWNX32');
+    </script>
+
+    <!-- Mermaid -->
+    <script src="https://unpkg.com/mermaid@8.9.3/dist/mermaid.min.js" integrity="sha384-nVmn6yKHyUktDHdQfBgpn1YPgEu8gDXTYI5qccfkF1j6oxBHjKEafySIuNs3UhEW" crossorigin="anonymous"></script>
+
+    <!-- Statiq.Plugins - Image Gallery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  
+
+</body>
+
+</html>
