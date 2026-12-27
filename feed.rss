@@ -5,17 +5,18 @@
 		<link>https://alexhedley.github.io/blog</link>
 		<description>Welcome to my blog!</description>
 		<copyright>Copyright © 2026</copyright>
-		<pubDate>Wed, 23 Dec 2026 18:38:41 GMT</pubDate>
-		<lastBuildDate>Wed, 23 Dec 2026 18:38:41 GMT</lastBuildDate>
+		<pubDate>Sun, 27 Dec 2026 11:31:22 GMT</pubDate>
+		<lastBuildDate>Sun, 27 Dec 2026 11:31:22 GMT</lastBuildDate>
 		<item>
 			<title>Napkin Look &amp; Feel .NET</title>
 			<link>https://alexhedley.github.io/blog/posts/napkinlaf-net</link>
 			<description>Creating a .NET version of the napkinlaf from java</description>
 			<author>alexhedley</author>
-			<enclosure url="https://alexhedley.github.io/blog/images/banner.png" length="0" type="image" />
+			<enclosure url="https://alexhedley.github.io/blog/posts/images/dotNET/napkinlaf/napkinlaf-blog-header.png" length="0" type="image" />
 			<guid>https://alexhedley.github.io/blog/posts/napkinlaf-net</guid>
 			<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
 			<content:encoded>&lt;!-- # Napkin Look &amp; Feel .NET --&gt;
+&lt;!-- ![Header](images/dotNET/napkinlaf/napkinlaf-blog-header.png "Header") --&gt;
 &lt;p&gt;Back in uni I was building java apps and used &lt;a href="https://napkinlaf.sourceforge.net/"&gt;napkinlaf&lt;/a&gt; as the theme.&lt;/p&gt;
 &lt;p&gt;Their overview states &lt;em&gt;The Napkin Look &amp;amp; Feel is a pluggable Java look and feel that looks like it was scrawled on a napkin. You can use it to make provisional work actually look provisional, or just for fun.&lt;/em&gt; which is why it's great when you're building a prototype. If you show someone a semi-working app, filled with sample data, smoke and mirrors and it's not production ready you know you're going to here will it be ready next week and you have to give the horrible news...&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/dotNET/napkinlaf/enabled-image-buttons.jpeg" alt="Enabled Image Buttons" title="Enabled Image Buttons"&gt;&lt;/p&gt;
@@ -28,6 +29,8 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://alexhedley.com/napkinlaf-net/"&gt;https://alexhedley.com/napkinlaf-net/&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://alexhedley.com/napkinlaf-net/docs/"&gt;https://alexhedley.com/napkinlaf-net/docs/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://alexhedley.com/napkinlaf-net/site/"&gt;https://alexhedley.com/napkinlaf-net/site/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://alexhedley.com/napkinlaf-net/stories/"&gt;https://alexhedley.com/napkinlaf-net/stories/&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="source"&gt;Source&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.nuget.org/packages/NapkinLaf.Components/"&gt;&lt;img src="https://img.shields.io/nuget/v/NapkinLaf.Components.svg?logo=nuget" alt="NuGet Version"&gt;&lt;/a&gt;
