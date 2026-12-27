@@ -10,11 +10,13 @@ tags:
   - copilot
 author: alexhedley
 published: 2026-12-23
-# image: /posts/images/
-# imageattribution: 
+image: /posts/images/dotNET/napkinlaf/napkinlaf-blog-header.png
+imageattribution: https://github.com/AlexHedley/napkinlaf-net
 ---
 
 <!-- # Napkin Look & Feel .NET -->
+
+<!-- ![Header](images/dotNET/napkinlaf/napkinlaf-blog-header.png "Header") -->
 
 Back in uni I was building java apps and used [napkinlaf](https://napkinlaf.sourceforge.net/) as the theme. 
 
@@ -22,7 +24,7 @@ Their overview states _The Napkin Look & Feel is a pluggable Java look and feel 
 
 ![Enabled Image Buttons](images/dotNET/napkinlaf/enabled-image-buttons.jpeg "Enabled Image Buttons")
 
-Adding another [project](https://alexhedley.com/projects/) to my unfinished pile I got to work, with the help of [GitHub Copilot](github-copilot), to build a web version of the theme to use in a Blazor app, and built a number of the components. There's a Blazor Server and WASM app showcasing the different controls you can use in your app. I also created a [Blazing Story](/blazingstory) project to showcase them all, be sure to check that out.
+Adding another [project](https://alexhedley.com/projects/) to my unfinished pile I got to work, with the help of [GitHub Copilot](github-copilot), to build a web version of the theme to use in a Blazor app, and built a number of the components. There's a Blazor Server and WASM app showcasing the different controls you can use in your app. I also created a [Blazing Story](blazingstory) project to showcase them all, be sure to check that out.
 
 Visit the [website](https://alexhedley.com/napkinlaf-net/) and the [docs](https://alexhedley.com/napkinlaf-net/docs/) on how to use it. I've published it on [GitHub Packages](https://github.com/AlexHedley/napkinlaf-net/pkgs/nuget/NapkinLaf.Components) with it's own [Release](https://github.com/AlexHedley/napkinlaf-net/releases) and [nuget](https://www.nuget.org/packages/NapkinLaf.Components/).
 
@@ -36,6 +38,8 @@ Are there any controls missing you'd want to use in your prototypes?
 
 - https://alexhedley.com/napkinlaf-net/
 - https://alexhedley.com/napkinlaf-net/docs/
+- https://alexhedley.com/napkinlaf-net/site/
+- https://alexhedley.com/napkinlaf-net/stories/
 
 ## Source
 
