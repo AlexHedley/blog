@@ -4,7 +4,7 @@
 	<title>Alex Hedley</title>
 	<link rel="self" href="https://alexhedley.github.io/blog" />
 	<rights>Copyright © 2026</rights>
-	<updated>2026-12-31T13:28:31Z</updated>
+	<updated>2026-12-31T20:22:02Z</updated>
 	<logo>https://alexhedley.github.io/blog/images/banner.png</logo>
 	<subtitle>Welcome to my blog!</subtitle>
 	<entry>
@@ -30,6 +30,63 @@
 &lt;p&gt;My final release of the year was a port of the Java NapkinLAF to .NET Blazor - &lt;a href="https://alexhedley.github.io/blog/napkinlaf-net"&gt;NapkinLAF .NET&lt;/a&gt;. A fun little UI lib, try it out and let me know what you think.&lt;/p&gt;
 </content>
 		<summary>A Year in review</summary>
+	</entry>
+	<entry>
+		<id>https://alexhedley.github.io/blog/posts/pdfnet</id>
+		<title>PDF .NET</title>
+		<author>
+			<name>alexhedley</name>
+		</author>
+		<link href="https://alexhedley.github.io/blog/posts/pdfnet" />
+		<link rel="enclosure" type="image" href="https://alexhedley.github.io/blog/posts/images/dotNET/pdfnet/pdfnet-blog-header.png" />
+		<updated>2026-12-31T00:00:00Z</updated>
+		<content>&lt;!-- # PDF .NET --&gt;
+&lt;!-- ![Header](images/dotNET/pdfnet/pdfnet-blog-header.png "Header") --&gt;
+&lt;p&gt;I had a need to merge 2 or more PDFs together. I didn't want to use an online service I had no control of and &lt;a href="https://alexhedley.github.io/blog/github-copilot"&gt;GitHub Copilot&lt;/a&gt; went to work creating various ways of doing so.&lt;/p&gt;
+&lt;p&gt;(A number of well made libraries have gone from OSS to paid licenses, which is all for the better, people deserve to compensated for their time.)&lt;/p&gt;
+&lt;p&gt;The outcome of this current project was a number of ways to achieve the same result. I kept the requirements very simple, a way to merge many existing PDFs, no other features. What started as a simple library and script to be the basis of a WASM app running in the browser with everything is client side turned into multiple desktops apps too.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Library&lt;/li&gt;
+&lt;li&gt;Script (I ❤️ &lt;a href="https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps"&gt;File-based apps&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;TUI&lt;/li&gt;
+&lt;li&gt;WASM&lt;/li&gt;
+&lt;li&gt;WinForms&lt;/li&gt;
+&lt;li&gt;WinUI&lt;/li&gt;
+&lt;li&gt;WPF&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/dotNET/pdfnet/one-pager.png" alt="One pager" title="One pager"&gt;&lt;/p&gt;
+&lt;h2 id="website"&gt;🌍 Website&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Marketing Site: &lt;a href="https://alexhedley.com/pdfnet/site/"&gt;https://alexhedley.com/pdfnet/site/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;WASM App: &lt;a href="https://alexhedley.com/pdfnet/"&gt;https://alexhedley.com/pdfnet/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Docs: &lt;a href="https://alexhedley.com/pdfnet/docs/"&gt;https://alexhedley.com/pdfnet/docs/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Dependency Check: &lt;a href="https://alexhedley.com/pdfnet/dependency-check/index.html"&gt;https://alexhedley.com/pdfnet/dependency-check/index.html&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="source"&gt;Source&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley/pdfnet"&gt;https://github.com/AlexHedley/pdfnet&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley/pdfnet/releases"&gt;https://github.com/AlexHedley/pdfnet/releases&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;em&gt;pdfNET-AH&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.nuget.org/packages/pdfNET-AH/"&gt;&lt;img src="https://img.shields.io/nuget/v/pdfNET-AH.svg?logo=nuget" alt="NuGet Version"&gt;&lt;/a&gt;
+&lt;a href="https://www.nuget.org/packages/pdfNET-AH/"&gt;&lt;img src="https://img.shields.io/nuget/dt/pdfNET-AH?logo=nuget/" alt="NuGet Downloads"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;pdfNET.Tui&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.nuget.org/packages/pdfNET.Tui/"&gt;&lt;img src="https://img.shields.io/nuget/v/pdfNET.Tui.svg?logo=nuget" alt="NuGet Version"&gt;&lt;/a&gt;
+&lt;a href="https://www.nuget.org/packages/pdfNET.Tui/"&gt;&lt;img src="https://img.shields.io/nuget/dt/pdfNET.Tui?logo=nuget/" alt="NuGet Downloads"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;nuget packages
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.nuget.org/packages/pdfNET-AH"&gt;https://www.nuget.org/packages/pdfNET-AH&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.nuget.org/packages/PdfNet.Tui/"&gt;https://www.nuget.org/packages/PdfNet.Tui/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley?tab=packages&amp;amp;repo_name=pdfnet"&gt;https://github.com/AlexHedley?tab=packages&amp;amp;repo_name=pdfnet&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+		<summary>Bring your documents together, without the extra steps.</summary>
 	</entry>
 	<entry>
 		<id>https://alexhedley.github.io/blog/posts/napkinlaf-net</id>
@@ -857,95 +914,5 @@ Doors at 5:30 PM&lt;/p&gt;
 &lt;!--?#/ Raw ?--&gt;
 </content>
 		<summary>Image Gallery</summary>
-	</entry>
-	<entry>
-		<id>https://alexhedley.github.io/blog/posts/talk-an-intro-to-blazor</id>
-		<title>An Intro To Blazor (Talk)</title>
-		<author>
-			<name>alexhedley</name>
-		</author>
-		<link href="https://alexhedley.github.io/blog/posts/talk-an-intro-to-blazor" />
-		<link rel="enclosure" type="image" href="https://alexhedley.github.io/blog/posts/images/meetups/dotnet/dotnet-may-2026.png" />
-		<updated>2026-05-27T00:00:00Z</updated>
-		<content>&lt;!-- # An Intro To Blazor (Talk) --&gt;
-&lt;!-- ![Flyer](images/meetups/dotnet/dotnet-may-2026.png "Flyer") --&gt;
-&lt;p&gt;May’s North East .NET Meetup - hosted by Opencast&lt;/p&gt;
-&lt;p&gt;The lovely folks over at Opencast have kindly offered to host the North East .NET Meetup as part of their Open Spaces initiative.&lt;/p&gt;
-&lt;p&gt;We will now be based at Unit 2, The Kiln, Hoults Yard, Newcastle‑upon‑Tyne NE6 1AB - plenty of free parking on site (input your reg at reception) and a short walk from the nearest Metro&lt;/p&gt;
-&lt;p&gt;We have a fairly relaxed agenda, but will follow:&lt;/p&gt;
-&lt;p&gt;5:30 - Doors Open&lt;br&gt;
-5:45 - Pizza arrival&lt;br&gt;
-6:00 - Introduction / Housekeeping&lt;br&gt;
-6:10 - Talks begin&lt;br&gt;
-8:00 - Closing&lt;/p&gt;
-&lt;p&gt;Who should attend:&lt;/p&gt;
-&lt;p&gt;Beginners and experienced .NET developers, architects, cloud engineers, and anyone curious about building smarter, AI-enhanced applications with Microsoft technologies.&lt;/p&gt;
-&lt;p&gt;Speaker 1: Babatunde Esanju&lt;/p&gt;
-&lt;p&gt;Title: Building Developer Tools in the Open: Lessons from PayBridge &amp;amp; CronCraft&lt;/p&gt;
-&lt;p&gt;Description:&lt;/p&gt;
-&lt;p&gt;Building a developer tool is one thing; building one that others actually adopt, contribute to, and integrate into their own production systems is something else entirely. In this talk, Babatunde will take you behind the scenes of two open-source projects: PayBridge.SDK, a unified .NET payment gateway abstraction adopted by developers across the .NET ecosystem, and CronCraft, a background job scheduling library that has been integrated into larger production projects and gained significant traction on GitHub.&lt;/p&gt;
-&lt;p&gt;He will unpack the full lifecycle of building developer tools in the open, from the initial problem-solving itch that sparked each project, through the painful API design decisions, versioning challenges, and documentation trade-offs, to the community dynamics that determine whether a library quietly fades or genuinely takes off. He will also explore what happens when your tool gets adopted by a larger project, and what that teaches you about writing code for an audience you'll never meet.&lt;/p&gt;
-&lt;p&gt;Whether you're thinking about open-sourcing your first library or you're already maintaining one, this talk will offer honest, practical insights into the craft of building tools that earn the trust of other engineers.&lt;/p&gt;
-&lt;p&gt;Speaker Bio:&lt;/p&gt;
-&lt;p&gt;Babatunde is a Software Engineer at TixTrack, where he architects enterprise-scale ticketing systems, and a co-founder of CareSyntra, an AI-powered care management platform built for UK care homes and domiciliary agencies. An active open-source contributor, he created PayBridge.SDK and CronCraft, tools now used by thousands of developers across the .NET ecosystem. He is the Lead Organizer of the .NET Nigeria Community, a Global AI Delegate for GAFAI, and the founder and host of TechNaija FM, a podcast amplifying African tech voices on the global stage. Based in Liverpool, he is passionate about building tools, communities, and conversations that bridge ecosystems.&lt;/p&gt;
-&lt;p&gt;Speaker 2: Alex Hedley&lt;/p&gt;
-&lt;p&gt;Title: An Intro to Blazor&lt;/p&gt;
-&lt;p&gt;Description:&lt;/p&gt;
-&lt;p&gt;In this presentation you will learn about the .NET Blazor framework, how to get started and a few interesting libraries.&lt;/p&gt;
-&lt;p&gt;Speaker Bio:&lt;/p&gt;
-&lt;p&gt;Alex Hedley is a Senior IT Consultant at Opencast, specialising in Software Development.&lt;/p&gt;
-&lt;p&gt;He has 15+ years consulting experience building Enterprise security applications, integrations etc.&lt;/p&gt;
-&lt;h2 id="details"&gt;Details&lt;/h2&gt;
-&lt;p&gt;🗓️ Wednesday, May 27&lt;br&gt;
-🕰 5:30 PM to 7:30 PM BST&lt;br&gt;
-📍 Hoults Estate, Unit 2, The Kiln, Walker Rd, Byker · Tyne and Wear&lt;br&gt;
-🔗 &lt;a href="https://www.meetup.com/dotnetmeetupnorth/events/314552885/"&gt;https://www.meetup.com/dotnetmeetupnorth/events/314552885/&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id="photos"&gt;📸 Photos&lt;/h2&gt;
-&lt;div class="image-gallery"&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Qasim-1.jpeg" data-lightbox="my-gallery" data-title="Qasim" data-alt="Qasim"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Qasim-1.jpeg" alt="Qasim" width="100pxpx"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Qasim-2.jpeg" data-lightbox="my-gallery" data-title="Qasim" data-alt="Qasim"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Qasim-2.jpeg" alt="Qasim" width="100pxpx"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Alex-1.jpeg" data-lightbox="my-gallery" data-title="Alex" data-alt="Alex"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Alex-1.jpeg" alt="Alex" width="100pxpx"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Alex-2.jpeg" data-lightbox="my-gallery" data-title="Alex" data-alt="Alex"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Alex-2.jpeg" alt="Alex" width="100pxpx"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Alex-3.jpeg" data-lightbox="my-gallery" data-title="Alex" data-alt="Alex"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Alex-3.jpeg" alt="Alex" width="100pxpx"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Babatunde-2.jpeg" data-lightbox="my-gallery" data-title="Babatunde" data-alt="Babatunde"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Babatunde-2.jpeg" alt="Babatunde" width="100pxpx"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Babatunde-3.jpeg" data-lightbox="my-gallery" data-title="Babatunde" data-alt="Babatunde"&gt;
-    &lt;img src="https://alexhedley.github.io/blog/images/meetups/dotnet/may2026/Babatunde-3.jpeg" alt="Babatunde" width="100pxpx"&gt;
-  &lt;/a&gt;
-&lt;/div&gt;
-&lt;!-- ![Qasim](images/meetups/dotnet/may2026/Qasim-1.jpeg "Qasim") --&gt;
-&lt;!-- ![Qasim](images/meetups/dotnet/may2026/Qasim-2.jpeg "Qasim") --&gt;
-&lt;!-- ![Alex](images/meetups/dotnet/may2026/Alex-1.jpeg "Alex") --&gt;
-&lt;!-- ![Alex](images/meetups/dotnet/may2026/Alex-2.jpeg "Alex") --&gt;
-&lt;!-- ![Alex](images/meetups/dotnet/may2026/Alex-3.jpeg "Alex") --&gt;
-&lt;!-- ![Babatunde](images/meetups/dotnet/may2026/Babatunde-2.jpeg "Babatunde") --&gt;
-&lt;!-- ![Babatunde](images/meetups/dotnet/may2026/Babatunde-3.jpeg "Babatunde") --&gt;
-&lt;!-- ![Speakers](images/meetups/dotnet/may2026/Speakers.jpeg "Speakers") --&gt;
-&lt;h2 id="video"&gt;Video&lt;/h2&gt;
-&lt;p&gt;Unfortunately it wasn't recorded but you can read the presentation in the links below.&lt;/p&gt;
-&lt;h2 id="links"&gt;🔗 Links&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://www.meetup.com/dotnetmeetupnorth/events/314552885/"&gt;https://www.meetup.com/dotnetmeetupnorth/events/314552885/&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://www.meetup.com/dotnetmeetupnorth/"&gt;https://www.meetup.com/dotnetmeetupnorth/&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://alex-hedley.github.io/talk-blazor/"&gt;https://alex-hedley.github.io/talk-blazor/&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://github.com/alex-hedley/talk-blazor"&gt;https://github.com/alex-hedley/talk-blazor&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-		<summary>Delivering a talk on Building a clone of Try.NET in Blazor WASM.</summary>
 	</entry>
 </feed>
