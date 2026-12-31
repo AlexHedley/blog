@@ -4,9 +4,33 @@
 	<title>Alex Hedley</title>
 	<link rel="self" href="https://alexhedley.github.io/blog" />
 	<rights>Copyright © 2026</rights>
-	<updated>2026-12-31T12:55:45Z</updated>
+	<updated>2026-12-31T13:28:31Z</updated>
 	<logo>https://alexhedley.github.io/blog/images/banner.png</logo>
 	<subtitle>Welcome to my blog!</subtitle>
+	<entry>
+		<id>https://alexhedley.github.io/blog/posts/2026-in-review</id>
+		<title>2026 In Review</title>
+		<author>
+			<name>alexhedley</name>
+		</author>
+		<link href="https://alexhedley.github.io/blog/posts/2026-in-review" />
+		<link rel="enclosure" type="image" href="https://alexhedley.github.io/blog/images/banner.png" />
+		<updated>2026-12-31T00:00:00Z</updated>
+		<content>&lt;!-- # 2026 in review --&gt;
+&lt;p&gt;Last year I wrote my &lt;a href="https://alexhedley.github.io/blog/2025-in-review"&gt;2025 In Review&lt;/a&gt;, it's time for &lt;strong&gt;2026&lt;/strong&gt;!&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Professional Achievements&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I'm Certified in &lt;a href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/?practice-assessment-type=certification"&gt;GitHub Copilot&lt;/a&gt;, completed this in Sept 2026. See my &lt;a href="https://alexhedley.github.io/blog/github-certifications-copilot"&gt;write up&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I moved jobs! In Oct I became a Lead Platform Dev. It's been a fantasic few months and looking forward to what I can achieve next year.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Personal Achievements&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;About 30 posts, a bit down on that last few years, I need to write up all the things I've done when I complete them!&lt;/p&gt;
+&lt;p&gt;In May I delivered my second .NET Meetup talk on &lt;a href="https://alexhedley.github.io/blog/talk-an-intro-to-blazor"&gt;An Intro To Blazor&lt;/a&gt;. It was a great experience and got a lot of engaging questions. Sadly it wasn't recoreded.&lt;/p&gt;
+&lt;p&gt;I'll be pulling the year end stats so I can compare with &lt;a href="https://alexhedley.github.io/blog/youtube-stats-mid-2026"&gt;YouTube Stats - Mid 2026&lt;/a&gt;. I released a video every Saturday for every month, except Dec, which I took off. See them on my YouTube Channel: &lt;strong&gt;&lt;a href="https://www.youtube.com/alexhedley8"&gt;@AlexHedley8&lt;/a&gt;&lt;/strong&gt; (or my &lt;a href="https://alexhedley.github.io/blog/courses"&gt;Courses&lt;/a&gt; page). I've been working on a new site &lt;del&gt;📼&lt;a href="https://alexhedley.github.io/blog/videos"&gt;Videos&lt;/a&gt;&lt;/del&gt; that I'll hopefully be deploying in the new year, just need to pull together the video listings and push!&lt;/p&gt;
+&lt;p&gt;I had some fun with a &lt;a href="https://alexhedley.github.io/blog/epson-tm-t88v"&gt;thermal receipt printer&lt;/a&gt;, made some progess with my &lt;a href="https://alexhedley.github.io/blog/statiq-plugins"&gt;Statiq Plugins&lt;/a&gt; with a new &lt;a href="https://alexhedley.github.io/blog/statiq-plugins-image-gallery"&gt;image gallery&lt;/a&gt; all helped with 🏷️&lt;a href="https://alexhedley.github.io/blog/blog/tags/copilot"&gt;copilot&lt;/a&gt;. Look out for some more work on 🏷️&lt;a href="https://alexhedley.github.io/blog/blog/tags/statiq"&gt;Statiq&lt;/a&gt;, I've got a lot of themes to finally release, and &lt;em&gt;spoiler&lt;/em&gt; a new VSCode/VS extension to help with blog writing.&lt;/p&gt;
+&lt;p&gt;A bit more work on &lt;a href="https://alexhedley.github.io/blog/dotnet-nocco"&gt;nocco&lt;/a&gt; and &lt;a href="https://alexhedley.github.io/blog/dotnet-by-example"&gt;.NET by Example&lt;/a&gt;, I haven't reviewed the &lt;a href="https://alexhedley.github.io/blog/dotnet-by-example-samples"&gt;Samples&lt;/a&gt; yet but I have added some cool embellishments with annotations and SVG figures to help explain the concepts in a different way.&lt;/p&gt;
+&lt;p&gt;My final release of the year was a port of the Java NapkinLAF to .NET Blazor - &lt;a href="https://alexhedley.github.io/blog/napkinlaf-net"&gt;NapkinLAF .NET&lt;/a&gt;. A fun little UI lib, try it out and let me know what you think.&lt;/p&gt;
+</content>
+		<summary>A Year in review</summary>
+	</entry>
 	<entry>
 		<id>https://alexhedley.github.io/blog/posts/napkinlaf-net</id>
 		<title>Napkin Look &amp; Feel .NET</title>
@@ -923,48 +947,5 @@ Doors at 5:30 PM&lt;/p&gt;
 &lt;/ul&gt;
 </content>
 		<summary>Delivering a talk on Building a clone of Try.NET in Blazor WASM.</summary>
-	</entry>
-	<entry>
-		<id>https://alexhedley.github.io/blog/posts/movem-web-level-builder</id>
-		<title>Movem Web - Level Builder</title>
-		<author>
-			<name>AlexHedley</name>
-		</author>
-		<link href="https://alexhedley.github.io/blog/posts/movem-web-level-builder" />
-		<link rel="enclosure" type="image" href="https://alexhedley.github.io/blog/images/banner.png" />
-		<updated>2026-04-14T00:00:00Z</updated>
-		<content>&lt;!-- # Movem Web - Level Builder --&gt;
-&lt;p&gt;What's a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; game without a Level Builder? I never knew the original Amiga game had one until I was looking for some assets for it.&lt;/p&gt;
-&lt;p&gt;I set &lt;a href="https://alexhedley.github.io/blog/github-copilot"&gt;GitHub Copilot&lt;/a&gt; off to do it's thing.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/movem/web/main-menu_3.png" alt="Main Menu" title="Main Menu"&gt;&lt;/p&gt;
-&lt;p&gt;Think it would look better if the level centered in the screen, will have to work out how to handle a larger height and width.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/movem/web/builder_1.png" alt="Builder" title="Builder"&gt;
-&lt;img src="https://alexhedley.github.io/blog/images/movem/web/builder_2.png" alt="Builder" title="Builder"&gt;
-&lt;img src="https://alexhedley.github.io/blog/images/movem/web/builder_3.png" alt="Builder" title="Builder"&gt;&lt;/p&gt;
-&lt;p&gt;I also asked for a way to allow you to test your level manually.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/movem/web/builder-test_1.png" alt="Builder" title="Builder"&gt;&lt;/p&gt;
-&lt;p&gt;This is where the solver will come in handy, run that and make sure it's possible or don't allow the level to be saved.&lt;/p&gt;
-&lt;p&gt;I'd built a stand alone &lt;a href="https://alexhedley.github.io/blog/movem-level-editor"&gt;level editor&lt;/a&gt; on macOS and then a web version a few years back, but thought it would be better to integrate this into a single app.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;🌍 &lt;a href="https://alexhedley.com/movem-level-editor/"&gt;https://alexhedley.com/movem-level-editor/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-level-editor"&gt;https://github.com/AlexHedley/movem-level-editor&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="site"&gt;🌍 Site&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://alexhedley.com/movem-web/"&gt;https://alexhedley.com/movem-web/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="project"&gt;Project&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web"&gt;https://github.com/AlexHedley/movem-web&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-level-editor"&gt;https://github.com/AlexHedley/movem-level-editor&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;🔒 &lt;a href="https://github.com/AlexHedley/Movem-Apple"&gt;https://github.com/AlexHedley/Movem-Apple&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;🔒 &lt;a href="https://github.com/AlexHedley/Movem-LevelMaker-macOS"&gt;https://github.com/AlexHedley/Movem-LevelMaker-macOS&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="links"&gt;🔗 Links&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lemonamiga.com/game/movem"&gt;https://www.lemonamiga.com/game/movem&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-		<summary>&lt;p&gt;What's a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; game without a Level Builder? I never knew the original Amiga game had one until I was looking for some assets for it.&lt;/p&gt;</summary>
 	</entry>
 </feed>
