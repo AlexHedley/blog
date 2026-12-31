@@ -4,7 +4,7 @@
 	<title>Alex Hedley</title>
 	<link rel="self" href="https://alexhedley.github.io/blog" />
 	<rights>Copyright © 2026</rights>
-	<updated>2026-12-27T11:31:22Z</updated>
+	<updated>2026-12-31T12:55:45Z</updated>
 	<logo>https://alexhedley.github.io/blog/images/banner.png</logo>
 	<subtitle>Welcome to my blog!</subtitle>
 	<entry>
@@ -46,6 +46,31 @@
 &lt;/ul&gt;
 </content>
 		<summary>Creating a .NET version of the napkinlaf from java</summary>
+	</entry>
+	<entry>
+		<id>https://alexhedley.github.io/blog/posts/aoc-2026</id>
+		<title>AoC - 2026</title>
+		<author>
+			<name>alexhedley</name>
+		</author>
+		<link href="https://alexhedley.github.io/blog/posts/aoc-2026" />
+		<link rel="enclosure" type="image" href="https://alexhedley.github.io/blog/images/banner.png" />
+		<updated>2026-12-01T00:00:00Z</updated>
+		<content>&lt;!-- # Advent of Code - 2026 --&gt;
+&lt;p&gt;AoC 2026 ⭐, C# again this year. Let's see how far I get :).&lt;/p&gt;
+&lt;h2 id="links"&gt;Links&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley/adventofcode2026"&gt;https://github.com/AlexHedley/adventofcode2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://alexhedley.com/adventofcode/"&gt;https://alexhedley.com/adventofcode/&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley/adventofcode"&gt;https://github.com/AlexHedley/adventofcode&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;?# Markdown ?&gt;
+&lt;?#/ Markdown ?&gt;
+</content>
+		<summary>Advent of Code</summary>
 	</entry>
 	<entry>
 		<id>https://alexhedley.github.io/blog/posts/isc2-ne-chapter-nov-2026</id>
@@ -941,42 +966,5 @@ Doors at 5:30 PM&lt;/p&gt;
 &lt;/ul&gt;
 </content>
 		<summary>&lt;p&gt;What's a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; game without a Level Builder? I never knew the original Amiga game had one until I was looking for some assets for it.&lt;/p&gt;</summary>
-	</entry>
-	<entry>
-		<id>https://alexhedley.github.io/blog/posts/movem-web-solver</id>
-		<title>Movem Solver</title>
-		<author>
-			<name>AlexHedley</name>
-		</author>
-		<link href="https://alexhedley.github.io/blog/posts/movem-web-solver" />
-		<link rel="enclosure" type="image" href="https://alexhedley.github.io/blog/images/banner.png" />
-		<updated>2026-04-13T00:00:00Z</updated>
-		<content>&lt;p&gt;I thought it would be nice to create a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; solver to help if you get stuck on any level. It also would help for testing new levels.&lt;/p&gt;
-&lt;p&gt;Click on the light bulb 💡 and it will begin solving the level for you.
-I will need to add in some speed controls and maybe a pause button.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web/blob/main/src/js/solver.js"&gt;solver.js&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Not all levels have a solution written up yet and I the current few were done by copilot I think without using the &lt;code&gt;solver.js&lt;/code&gt; because of the way it was trying to run it.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web/blob/main/src/js/solutions.js"&gt;solutions.js&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/movem/web/solver.png" alt="Solver" title="Solver"&gt;&lt;/p&gt;
-&lt;p&gt;I need to spend some more time polishing this but it's working ok for now.&lt;/p&gt;
-&lt;h2 id="site"&gt;🌍 Site&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://alexhedley.com/movem-web/"&gt;https://alexhedley.com/movem-web/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="project"&gt;Project&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web"&gt;https://github.com/AlexHedley/movem-web&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;🔒 &lt;a href="https://github.com/AlexHedley/Movem-Apple"&gt;https://github.com/AlexHedley/Movem-Apple&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="links"&gt;🔗 Links&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lemonamiga.com/game/movem"&gt;https://www.lemonamiga.com/game/movem&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-		<summary>&lt;p&gt;I thought it would be nice to create a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; solver to help if you get stuck on any level. It also would help for testing new levels.&lt;/p&gt;</summary>
 	</entry>
 </feed>

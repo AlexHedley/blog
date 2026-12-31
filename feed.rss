@@ -5,8 +5,8 @@
 		<link>https://alexhedley.github.io/blog</link>
 		<description>Welcome to my blog!</description>
 		<copyright>Copyright © 2026</copyright>
-		<pubDate>Sun, 27 Dec 2026 11:31:22 GMT</pubDate>
-		<lastBuildDate>Sun, 27 Dec 2026 11:31:22 GMT</lastBuildDate>
+		<pubDate>Thu, 31 Dec 2026 12:55:45 GMT</pubDate>
+		<lastBuildDate>Thu, 31 Dec 2026 12:55:45 GMT</lastBuildDate>
 		<item>
 			<title>Napkin Look &amp; Feel .NET</title>
 			<link>https://alexhedley.github.io/blog/posts/napkinlaf-net</link>
@@ -43,6 +43,30 @@
 &lt;ul&gt;
 &lt;li&gt;Original source: &lt;a href="https://napkinlaf.sourceforge.net/"&gt;https://napkinlaf.sourceforge.net/&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
+</content:encoded>
+			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
+		</item>
+		<item>
+			<title>AoC - 2026</title>
+			<link>https://alexhedley.github.io/blog/posts/aoc-2026</link>
+			<description>Advent of Code</description>
+			<author>alexhedley</author>
+			<enclosure url="https://alexhedley.github.io/blog/images/banner.png" length="0" type="image" />
+			<guid>https://alexhedley.github.io/blog/posts/aoc-2026</guid>
+			<pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;!-- # Advent of Code - 2026 --&gt;
+&lt;p&gt;AoC 2026 ⭐, C# again this year. Let's see how far I get :).&lt;/p&gt;
+&lt;h2 id="links"&gt;Links&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley/adventofcode2026"&gt;https://github.com/AlexHedley/adventofcode2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://alexhedley.com/adventofcode/"&gt;https://alexhedley.com/adventofcode/&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/AlexHedley/adventofcode"&gt;https://github.com/AlexHedley/adventofcode&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;?# Markdown ?&gt;
+&lt;?#/ Markdown ?&gt;
 </content:encoded>
 			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
 		</item>
@@ -925,42 +949,6 @@ Doors at 5:30 PM&lt;/p&gt;
 &lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-level-editor"&gt;https://github.com/AlexHedley/movem-level-editor&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;🔒 &lt;a href="https://github.com/AlexHedley/Movem-Apple"&gt;https://github.com/AlexHedley/Movem-Apple&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;🔒 &lt;a href="https://github.com/AlexHedley/Movem-LevelMaker-macOS"&gt;https://github.com/AlexHedley/Movem-LevelMaker-macOS&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="links"&gt;🔗 Links&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.lemonamiga.com/game/movem"&gt;https://www.lemonamiga.com/game/movem&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</content:encoded>
-			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
-		</item>
-		<item>
-			<title>Movem Solver</title>
-			<link>https://alexhedley.github.io/blog/posts/movem-web-solver</link>
-			<description>&lt;p&gt;I thought it would be nice to create a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; solver to help if you get stuck on any level. It also would help for testing new levels.&lt;/p&gt;</description>
-			<author>AlexHedley</author>
-			<enclosure url="https://alexhedley.github.io/blog/images/banner.png" length="0" type="image" />
-			<guid>https://alexhedley.github.io/blog/posts/movem-web-solver</guid>
-			<pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;p&gt;I thought it would be nice to create a 🏷️&lt;a href="https://alexhedley.github.io/blog/tags/movem"&gt;movem&lt;/a&gt; solver to help if you get stuck on any level. It also would help for testing new levels.&lt;/p&gt;
-&lt;p&gt;Click on the light bulb 💡 and it will begin solving the level for you.
-I will need to add in some speed controls and maybe a pause button.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web/blob/main/src/js/solver.js"&gt;solver.js&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Not all levels have a solution written up yet and I the current few were done by copilot I think without using the &lt;code&gt;solver.js&lt;/code&gt; because of the way it was trying to run it.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web/blob/main/src/js/solutions.js"&gt;solutions.js&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://alexhedley.github.io/blog/images/movem/web/solver.png" alt="Solver" title="Solver"&gt;&lt;/p&gt;
-&lt;p&gt;I need to spend some more time polishing this but it's working ok for now.&lt;/p&gt;
-&lt;h2 id="site"&gt;🌍 Site&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://alexhedley.com/movem-web/"&gt;https://alexhedley.com/movem-web/&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="project"&gt;Project&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/AlexHedley/movem-web"&gt;https://github.com/AlexHedley/movem-web&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;🔒 &lt;a href="https://github.com/AlexHedley/Movem-Apple"&gt;https://github.com/AlexHedley/Movem-Apple&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="links"&gt;🔗 Links&lt;/h2&gt;
 &lt;ul&gt;
